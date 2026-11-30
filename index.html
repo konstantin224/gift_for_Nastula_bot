@@ -23,7 +23,7 @@ button:disabled{opacity:.6}
 <script>
 const tg=Telegram.WebApp;tg.ready();tg.expand();
 const q=new URLSearchParams(location.search),code=q.get('c'),target=+q.get('t'),left=(q.get('l')||'0,1,2,3,4').split(',').map(Number);
-const C=[["💝","Самый желанный"],["🍫","Сладость"],["🧦","Практичный подарок"],["💌","Открыточка"],["🤗","Тактильность"]];
+const C=[["💝","Самый желанный"],["🍫","Радость"],["🧦","Практичный подарок"],["💌","Тебе послание!"],["🤗","Комплимент дня"]];
 const cv=document.getElementById('w'),x=cv.getContext('2d'),n=5,arc=2*Math.PI/n,r=340;
 const cols=["#ff7ccf","#ffb3e0"];
 C.forEach((c,i)=>{
